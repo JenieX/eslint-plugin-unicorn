@@ -1,0 +1,12 @@
+{
+  "$schema": "file:///D:/projects/json-schemas/tsconfig.json",
+
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "strict": true
+  },
+
+  "include": ["tsdown.config.mts"]
+}
