@@ -1,8 +1,14 @@
 {
+  "$schema": "file:///D:/projects/json-schemas/package.json",
   "name": "eslint-plugin-unicorn-legacy",
   "version": "0.0.1",
   "type": "commonjs",
   "license": "MIT",
+  "main": "./dist/index.js",
+  "exports": {
+    ".": "./dist/index.js",
+    "./package.json": "./package.json"
+  },
   "files": [
     "configs",
     "index.d.ts",
@@ -66,10 +72,5 @@
     "typescript": "^5.7.3",
     "vue-eslint-parser": "^9.4.3",
     "yaml": "^2.7.0"
-  },
-  "main": "./dist/index.js",
-  "exports": {
-    ".": "./dist/index.js",
-    "./package.json": "./package.json"
   }
 }
